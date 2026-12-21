@@ -103,3 +103,24 @@ Colonne « Original probable » : rapprochement fait **à partir des titres**, �
 | Citsa Connaissance cachée | `UCgVzKhMQBOjMfVowmy_Z2LA` | 06/12/2025 | 4 720 / 434 195 / 117 | +237 679562509 et **+237 677246193** | Même description copiée et **même numéro que CITSA Diffusion** |
 | Citsa International | `UCzs9DM0nG-zNoblRvtAep9Q` | 17/02/2026 | 5 / 399 / 40 | +237 696696969 et **+237 677246193** | Se présente comme une traduction de « notre chaîne originale » |
 | ONG CITSA INTERNATIONAL | `UCiyDl9lE31ZtHvKCxUQD90A` | 31/10/2026 | 3 / 309 / 8 | +237 687697980 (« WhatsApp unique ») | Autre numéro, se présente comme le maître |
+
+---
+
+## Mise à jour du 21/12/2026 : chaîne « ACTIONS PANAFRICAINES »
+
+| | |
+|---|---|
+| Chaîne | ACTIONS PANAFRICAINES, ID `UCHd2RAjFcSgri3MIHXFKPUA`, créée le 04/04/2026, 611 abonnés, 42 vidéos |
+| Vidéo signalée | https://youtu.be/9vHVXI4-EhI « "On s'est tous trompé sur l'Afrique" \| Mbombog Mbog Bassong », publiée le 18/12/2026, **43 min**, 19 558 vues en 3 jours |
+| Original CITSA | https://youtu.be/SEWCloSxSds « La Palabre des Kolas épi 10 : comment reconstruire la pensée africaine », publiée le 23/11/2026, **49 min 52**, 19 687 vues |
+
+**Ce cas est différent de CITSA Diffusion :**
+- La chaîne ne se fait pas passer pour CITSA. Elle publie surtout ses propres interviews (Prof. Pondi, Dr Bella Bodo, etc.).
+- La vidéo **cite CITSA comme source** et donne le lien de l'original.
+- Elle reprend 43 minutes sur les 49 min 52 de l'émission, soit la quasi-totalité.
+- **Sa description affirme que l'original est publié « sous licence Creative Commons Attribution (CC BY) ».**
+
+**Point bloquant à vérifier par le client :** la licence de l'original dans YouTube Studio → Contenu → la vidéo → Détails → « Afficher plus » → **Licence**.
+- **Si « Creative Commons – Attribution »** : n'importe qui peut réutiliser la vidéo en citant CITSA. La réutilisation est **légale** et **aucune plainte n'est possible** pour cette vidéo, et la licence ne peut pas être retirée pour cette vidéo. Il faut repasser les prochaines vidéos en « Licence YouTube standard ».
+- **Si « Licence YouTube standard »** : l'affirmation de la description est fausse et la vidéo peut être signalée comme les autres. La mention de la source n'autorise pas à reprendre une émission presque entière.
+- Une autre vidéo de cette chaîne avec le même intervenant mérite d'être vérifiée : https://youtu.be/GPF5B1sJTPY « "L'école Africaine est meilleure que les autres" \| Mbombog Mbog Bassong » (56 min 53, 08/12/2026). Origine non identifiée.

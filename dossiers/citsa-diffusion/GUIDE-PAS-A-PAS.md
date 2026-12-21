@@ -39,6 +39,15 @@ Envoyez-lui ce message :
 - [ ] **Réponse 1 = « Oui, c'est quelqu'un de chez nous »** → **STOP.** On ne porte pas plainte. Le client règle la situation en interne (suppression de la chaîne ou transfert des vidéos).
 - [ ] Noter dans le tableau de `preuves-citsa-diffusion.md` les épisodes d'origine indiqués par le client.
 
+### 1.b Vérifier la licence des vidéos originales (5 min, indispensable)
+
+Dans YouTube Studio → **Contenu** → cliquer sur une vidéo → **Détails** → **Afficher plus** → **Licence**.
+
+- **« Licence YouTube standard »** → on peut porter plainte.
+- **« Creative Commons – Attribution »** → n'importe qui a le droit de reprendre la vidéo en citant CITSA. **Pas de plainte possible** pour cette vidéo, et la licence ne peut pas être retirée pour elle. Il faut repasser les nouvelles vidéos en licence standard (et changer le réglage par défaut : Paramètres → Mise en ligne par défaut → Licence).
+
+Vérifiez au minimum chaque épisode cité dans les listes d'envoi. Une plainte contre une vidéo sous licence Creative Commons serait abusive et peut se retourner contre la chaîne CITSA.
+
 ---
 
 ## ÉTAPE 2 : Sauvegarder les preuves (15 min, AVANT de signaler)
